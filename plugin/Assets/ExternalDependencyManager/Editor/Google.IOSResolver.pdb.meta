@@ -1,8 +1,8 @@
 fileFormatVersion: 2
-guid: baf24db2bf904e729e7796721c09e8ad
+guid: 881335d96ef842c3a49fcaa779ab4418
 labels:
-- gvh_version-1.2.186
-- gvhp_exportpath-ExternalDependencyManager/Editor/1.2.186/Google.IOSResolver.pdb
+- gvh_version-1.2.190
+- gvhp_exportpath-ExternalDependencyManager/Editor/1.2.190/Google.IOSResolver.pdb
 - gvh
 timeCreated: 1538009133
 licenseType: Pro

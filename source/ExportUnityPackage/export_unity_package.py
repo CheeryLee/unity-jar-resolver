@@ -2456,7 +2456,8 @@ class PackageConfiguration(ConfigurationBlock):
       for common_manifest_key, upm_manifest_key in (("display_name",
                                                      "displayName"),
                                                     ("keywords", "keywords"),
-                                                    ("author", "author")):
+                                                    ("author", "author"),
+                                                    ("deprecated", "deprecated")):
         common_manifest_value = safe_dict_get_value(common_manifest,
                                                     common_manifest_key)
         safe_dict_set_value(package_manifest, upm_manifest_key,
@@ -2480,6 +2481,8 @@ class PackageConfiguration(ConfigurationBlock):
     if self.upm_manifest:
       safe_dict_set_value(package_manifest, "unity",
                           safe_dict_get_value(self.upm_manifest, "unity"))
+      safe_dict_set_value(package_manifest, "unityRelease",
+                          safe_dict_get_value(self.upm_manifest, "unityRelease"))
       safe_dict_set_value(package_manifest, "samples",
                           safe_dict_get_value(self.upm_manifest, "samples"))
       dependencies = safe_dict_get_value(

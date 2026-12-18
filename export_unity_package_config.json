@@ -67,7 +67,9 @@
       "common_manifest" : {
         "name": "com.google.external-dependency-manager",
         "display_name": "External Dependency Manager for Unity",
+        "deprecated": "This package is deprecated. Use <a href=\"com.unity3d.kharma:upmpackage/com.unity.external-dependency-manager\">External Dependency Manager official Unity Package</a> instead.",
         "description": [
+          "This package is deprecated. Use <a href=\"com.unity3d.kharma:upmpackage/com.unity.external-dependency-manager\">External Dependency Manager official Unity Package</a> instead.",
           "External Dependency Manager for Unity (EDM4U) can be used by any ",
           "Unity plugin that requires Android specific libraries (e.g. AARs), ",
           "iOS CocoaPods, version management of transitive dependencies, ",
